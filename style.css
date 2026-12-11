@@ -18,6 +18,25 @@ body{
     -20px -20px 60px #a5a2a2  ;
     width: 320px;
 }
+.output{
+        background: #e0e5ec ;
+    border-radius: 30px ;
+    padding: 25px;
+    box-shadow: 20px  20px 60px #d3d5d8,
+    -20px -20px 60px #a5a2a2  ;
+    width: 320px;
+    margin-right: 10%;
+}
+small{
+        color: #555;
+    font-size: 24px;
+    font-weight: 600;
+
+}
+small::before{
+    content: 'Recent Operations :';
+
+}
 .display{
     margin-bottom: 25px;
 }
@@ -68,4 +87,17 @@ gap: 15px;
     color: #d13d7c;
     grid-column: span 2;
     width: 135px;
+}
+
+
+
+/* Mobile */
+@media screen and (max-width: 750px) {
+
+
+.output{
+    display: none;
+}
+
+  
 }

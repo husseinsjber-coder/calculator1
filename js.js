@@ -1,4 +1,6 @@
 const display = document.getElementById("result");
+ let sh = document.getElementById('sh');
+ let x ;
 function appendcharacter(char) {
     
     if (display.value ==='0') {
@@ -22,7 +24,8 @@ function calculator() {
 
     try {
         display.value =eval(display.value);
-        
+        localStorage.recent= JSON.stringify(display.value);
+        showRecent()
     } catch (error) {
         display.value ="Error";
     }
@@ -30,3 +33,13 @@ if (display.value ==="function Error() { [native code] }") {
     display.value =''
 }
 }
+
+
+function showRecent() {
+    if (display.value ==="function Error() { [native code] }") {
+    display.value =''
+}
+if (display.value !='') {
+            sh.textContent = display.value ;
+    
+}}
